@@ -1,1 +1,1 @@
-# Ph-t-hi-n-bi-n-b-ng-b-l-c-th-ng-cao-Ideal-trong-mi-n-Fourier-
+#Phát hiện biên bằng bộ lọc thông cao Ideal trong miền Fourier 
